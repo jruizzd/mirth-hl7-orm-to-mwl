@@ -1,1 +1,0 @@
-# mirth-hl7-worklist-project

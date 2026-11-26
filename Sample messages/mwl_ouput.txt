@@ -1,0 +1,8 @@
+PatientID=1001
+MRN=1001
+PatientName=DOE^JOHN
+DOB=19900101
+Sex=M
+Accession=ORD12345
+Procedure=CT Head Without Contrast
+Location=ER

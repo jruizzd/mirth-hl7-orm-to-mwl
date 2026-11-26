@@ -1,3 +1,5 @@
+// This transformer creates a simulated MWL output
+
 PatientID=1001
 MRN=1001
 PatientName=DOE^JOHN
